@@ -167,7 +167,7 @@ section {
 
 .btn:hover{
     transform: scale(1.05);
-    box-shadow: 0 0 25px var(--main-color)
+    box-shadow: 0 0 25px var(--main-color),
                 0 0 50px var(--main-color);
 }
 
@@ -228,12 +228,6 @@ section {
 
 ::-webkit-scrollbar-track{
     background-color: var(--bg-color);
-}
-
-.skills h2{
-    font-size: 3rem;
-    font-weight: 700;
-    margin-bottom: 2rem;
 }
 
 .skills{
@@ -332,13 +326,19 @@ section {
     color: black;
 }
 
+.project-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
 .projects h2{
     color: var(--text-color);
 }
 
 .projects-container{
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
     align-items: center;
     gap: 2.5rem;
 }
@@ -371,20 +371,25 @@ section {
     padding: 5rem;
 }
 
-.projects-info img{
+.projects-icon{
     width: 50%;
     height: 50%;
     object-fit: cover;
+    transition: 0.4s ease-in-out;
+}
+
+.projects-box:hover .projects-icon {
+    filter: invert(39%) sepia(32%) saturate(3994%) hue-rotate(1deg) brightness(103%) contrast(104%);
 }
 
 .projects-info h4{
-    font-size: 2rem;
+    font-size: 3rem;
     margin: 2rem 0;
     font-weight: 800;
 }
 
 .projects-info p{
-    font-size: 1rem;
+    font-size: 1.3rem;
     font-weight: 600;
     line-height: 1.7;
 }
@@ -456,7 +461,7 @@ section {
 }
 
 @media(max-width: 1024px){
-    #medu-icon{
+    #menu-icon{
         display: block;
     }
 
@@ -470,6 +475,7 @@ section {
         border-left: 2px solid var(--main-color);
         border-bottom: 2px solid var(--main-color);
         border-bottom-left-radius: 2rem;
+        display: none;
     }
 
     .navbar a{
